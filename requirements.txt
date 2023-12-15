@@ -1,0 +1,10 @@
+# No external dependencies required
+# This application uses only Python standard library modules:
+# - tkinter (GUI framework)
+# - sqlite3 (database)
+# - json (data export)
+# - datetime (timestamp handling)
+# - os (file operations)
+
+# Python version requirement
+# Python 3.6 or higher recommended 
